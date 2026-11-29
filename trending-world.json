@@ -1,6 +1,6 @@
 {
   "country_code": "",
-  "generated_at": "2026-11-20T00:00:00Z",
+  "generated_at": "2026-11-29T15:22:12Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas around the world",
   "sub": "Upcoming festivals and events — dates checked on official sites. Tap one to see flights.",
@@ -40,6 +40,15 @@
       "source": "https://www.melbournepark.com.au/event/australian-open-2027/",
       "source_name": "Melbourne Park",
       "route": "australia"
+    },
+    {
+      "title": "Dubai Desert Classic",
+      "blurb": "Professional golf tournament at Emirates Golf Club in Dubai",
+      "dates": "21–24 Jan 2027",
+      "end": "2027-01-24",
+      "source": "https://www.dubaidesertclassic.com/",
+      "source_name": "Dubai Desert Classic",
+      "route": "uae"
     },
     {
       "title": "Carnival of Venice",

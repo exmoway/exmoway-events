@@ -1,6 +1,6 @@
 {
   "country_code": "GB",
-  "generated_at": "2026-11-22T10:05:00Z",
+  "generated_at": "2026-11-29T15:22:12Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events reachable from the UK — dates checked on official sites. Tap one to see flights.",
@@ -49,6 +49,20 @@
         "to": "EDI",
         "dep": "2026-12-30",
         "ret": "2027-01-01"
+      }
+    },
+    {
+      "title": "Dubai Desert Classic",
+      "blurb": "Professional golf tournament at Emirates Golf Club in Dubai",
+      "dates": "21–24 Jan 2027",
+      "end": "2027-01-24",
+      "source": "https://www.dubaidesertclassic.com/",
+      "source_name": "Dubai Desert Classic",
+      "search": {
+        "from": "LHR",
+        "to": "DXB",
+        "dep": "2027-01-20",
+        "ret": "2027-01-25"
       }
     },
     {

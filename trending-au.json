@@ -1,6 +1,6 @@
 {
   "country_code": "AU",
-  "generated_at": "2026-11-24T02:12:35Z",
+  "generated_at": "2026-11-29T15:22:12Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from Australia — dates checked on official sites. Tap one to see flights from Sydney.",
@@ -45,6 +45,20 @@
       "source": "https://www.melbournepark.com.au/event/australian-open-2027/",
       "source_name": "Melbourne Park",
       "route": "sydney-to-melbourne"
+    },
+    {
+      "title": "Dubai Desert Classic",
+      "blurb": "Professional golf tournament at Emirates Golf Club in Dubai",
+      "dates": "21–24 Jan 2027",
+      "end": "2027-01-24",
+      "source": "https://www.dubaidesertclassic.com/",
+      "source_name": "Dubai Desert Classic",
+      "search": {
+        "from": "SYD",
+        "to": "DXB",
+        "dep": "2027-01-20",
+        "ret": "2027-01-25"
+      }
     },
     {
       "title": "Lunar New Year",
