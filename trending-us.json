@@ -1,6 +1,6 @@
 {
   "country_code": "US",
-  "generated_at": "2026-12-02T02:12:42Z",
+  "generated_at": "2026-12-03T02:12:10Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from the US — dates checked on official sites. Tap one to see flights from New York.",
@@ -54,6 +54,20 @@
         "to": "SYD",
         "dep": "2026-12-27",
         "ret": "2027-01-05"
+      }
+    },
+    {
+      "title": "Celtic Connections in Glasgow",
+      "blurb": "Folk, roots and world music festival at venues across Glasgow, Scotland",
+      "dates": "14–31 Jan 2027",
+      "end": "2027-01-31",
+      "source": "https://www.celticconnections.com/",
+      "source_name": "Celtic Connections",
+      "search": {
+        "from": "JFK",
+        "to": "GLA",
+        "dep": "2027-01-13",
+        "ret": "2027-02-01"
       }
     },
     {
@@ -133,20 +147,6 @@
         "to": "LAX",
         "dep": "2027-02-12",
         "ret": "2027-02-15"
-      }
-    },
-    {
-      "title": "Sydney Gay and Lesbian Mardi Gras",
-      "blurb": "Festival of parties, arts and events in Sydney, Australia, with the parade on the closing weekend",
-      "dates": "12 Feb – 7 Mar 2027",
-      "end": "2027-03-07",
-      "source": "https://www.mardigras.org.au",
-      "source_name": "Sydney Mardi Gras",
-      "search": {
-        "from": "JFK",
-        "to": "SYD",
-        "dep": "2027-02-11",
-        "ret": "2027-03-08"
       }
     },
     {

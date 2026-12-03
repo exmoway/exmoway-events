@@ -1,6 +1,6 @@
 {
   "country_code": "",
-  "generated_at": "2026-12-02T02:12:42Z",
+  "generated_at": "2026-12-03T02:12:10Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas around the world",
   "sub": "Upcoming festivals and events — dates checked on official sites. Tap one to see flights.",
@@ -40,6 +40,15 @@
       "source": "https://www.sydneynewyearseve.com/",
       "source_name": "City of Sydney",
       "route": "australia"
+    },
+    {
+      "title": "Celtic Connections in Glasgow",
+      "blurb": "Folk, roots and world music festival at venues across Glasgow, Scotland",
+      "dates": "14–31 Jan 2027",
+      "end": "2027-01-31",
+      "source": "https://www.celticconnections.com/",
+      "source_name": "Celtic Connections",
+      "route": "united-kingdom"
     },
     {
       "title": "Up Helly Aa fire festival in Lerwick",
@@ -94,15 +103,6 @@
       "source": "https://www.mom.gov.sg/employment-practices/public-holidays",
       "source_name": "Singapore Ministry of Manpower",
       "route": "singapore"
-    },
-    {
-      "title": "Super Bowl LXI, Los Angeles",
-      "blurb": "The NFL championship game at SoFi Stadium in Inglewood",
-      "dates": "14 Feb 2027",
-      "end": "2027-02-14",
-      "source": "https://www.santamonica.com/event/super-bowl-lxi-at-sofi-stadium",
-      "source_name": "Santa Monica Travel & Tourism",
-      "route": "usa"
     },
     {
       "title": "Thailand's cool season",

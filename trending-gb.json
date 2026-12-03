@@ -1,6 +1,6 @@
 {
   "country_code": "GB",
-  "generated_at": "2026-12-02T02:12:42Z",
+  "generated_at": "2026-12-03T02:12:10Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events reachable from the UK — dates checked on official sites. Tap one to see flights.",
@@ -63,6 +63,20 @@
         "to": "EDI",
         "dep": "2026-12-30",
         "ret": "2027-01-01"
+      }
+    },
+    {
+      "title": "Celtic Connections in Glasgow",
+      "blurb": "Folk, roots and world music festival at venues across Glasgow, Scotland",
+      "dates": "14–31 Jan 2027",
+      "end": "2027-01-31",
+      "source": "https://www.celticconnections.com/",
+      "source_name": "Celtic Connections",
+      "search": {
+        "from": "LHR",
+        "to": "GLA",
+        "dep": "2027-01-13",
+        "ret": "2027-02-01"
       }
     },
     {
@@ -139,15 +153,6 @@
       "title": "Winter sun in Tenerife",
       "blurb": "Reliable winter warmth in the Canary Islands",
       "route": "london-to-tenerife-south"
-    },
-    {
-      "title": "Holi in India",
-      "blurb": "The festival of colours (the exact date can vary by state)",
-      "dates": "22 Mar 2027",
-      "end": "2027-03-22",
-      "source": "https://www.officeholidays.com/holidays/india/holi",
-      "source_name": "Office Holidays",
-      "route": "london-to-delhi"
     }
   ]
 }
