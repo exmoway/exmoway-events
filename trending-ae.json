@@ -1,6 +1,6 @@
 {
   "country_code": "AE",
-  "generated_at": "2026-12-05T02:15:00Z",
+  "generated_at": "2026-12-06T02:12:32Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from the UAE — dates checked on official sites. Tap one to see flights from Dubai.",
@@ -15,7 +15,7 @@
       "search": {
         "from": "DXB",
         "to": "LYS",
-        "dep": "2026-12-04",
+        "dep": "2026-12-06",
         "ret": "2026-12-09"
       }
     },
@@ -41,6 +41,15 @@
         "dep": "2026-12-29",
         "ret": "2027-01-02"
       }
+    },
+    {
+      "title": "Jaipur Literature Festival",
+      "blurb": "Five days of author talks and book launches in Jaipur, India",
+      "dates": "14–18 Jan 2027",
+      "end": "2027-01-18",
+      "source": "https://www.jaipurliteraturefestival.org/",
+      "source_name": "Jaipur Literature Festival",
+      "route": "dubai-to-delhi"
     },
     {
       "title": "Australian Open tennis",

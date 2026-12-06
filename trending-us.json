@@ -1,6 +1,6 @@
 {
   "country_code": "US",
-  "generated_at": "2026-12-05T02:15:00Z",
+  "generated_at": "2026-12-06T02:12:32Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from the US — dates checked on official sites. Tap one to see flights from New York.",
@@ -15,7 +15,7 @@
       "search": {
         "from": "JFK",
         "to": "LYS",
-        "dep": "2026-12-04",
+        "dep": "2026-12-06",
         "ret": "2026-12-09"
       }
     },
@@ -54,6 +54,20 @@
         "to": "SYD",
         "dep": "2026-12-27",
         "ret": "2027-01-05"
+      }
+    },
+    {
+      "title": "Jaipur Literature Festival",
+      "blurb": "Five days of author talks and book launches in Jaipur, India",
+      "dates": "14–18 Jan 2027",
+      "end": "2027-01-18",
+      "source": "https://www.jaipurliteraturefestival.org/",
+      "source_name": "Jaipur Literature Festival",
+      "search": {
+        "from": "JFK",
+        "to": "JAI",
+        "dep": "2027-01-13",
+        "ret": "2027-01-19"
       }
     },
     {
@@ -133,20 +147,6 @@
         "to": "GIG",
         "dep": "2027-02-05",
         "ret": "2027-02-11"
-      }
-    },
-    {
-      "title": "Super Bowl LXI, Los Angeles",
-      "blurb": "The NFL championship game at SoFi Stadium in Inglewood",
-      "dates": "14 Feb 2027",
-      "end": "2027-02-14",
-      "source": "https://www.santamonica.com/event/super-bowl-lxi-at-sofi-stadium",
-      "source_name": "Santa Monica Travel & Tourism",
-      "search": {
-        "from": "JFK",
-        "to": "LAX",
-        "dep": "2027-02-12",
-        "ret": "2027-02-15"
       }
     },
     {

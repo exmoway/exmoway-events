@@ -1,6 +1,6 @@
 {
   "country_code": "TH",
-  "generated_at": "2026-12-05T02:15:00Z",
+  "generated_at": "2026-12-06T02:12:32Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from Thailand — dates checked on official sites. Tap one to see flights from Bangkok.",
@@ -15,7 +15,7 @@
       "search": {
         "from": "BKK",
         "to": "LYS",
-        "dep": "2026-12-04",
+        "dep": "2026-12-06",
         "ret": "2026-12-09"
       }
     },
@@ -49,6 +49,20 @@
         "to": "SYD",
         "dep": "2026-12-29",
         "ret": "2027-01-03"
+      }
+    },
+    {
+      "title": "Jaipur Literature Festival",
+      "blurb": "Five days of author talks and book launches in Jaipur, India",
+      "dates": "14–18 Jan 2027",
+      "end": "2027-01-18",
+      "source": "https://www.jaipurliteraturefestival.org/",
+      "source_name": "Jaipur Literature Festival",
+      "search": {
+        "from": "BKK",
+        "to": "JAI",
+        "dep": "2027-01-13",
+        "ret": "2027-01-19"
       }
     },
     {
@@ -123,20 +137,6 @@
         "to": "SYD",
         "dep": "2027-02-11",
         "ret": "2027-03-08"
-      }
-    },
-    {
-      "title": "Australian Grand Prix",
-      "blurb": "Formula 1 race weekend in Melbourne, including the first Formula 1 sprint race in Australia",
-      "dates": "1–4 Apr 2027",
-      "end": "2027-04-04",
-      "source": "https://www.premier.vic.gov.au/melbourne-start-2027-formula-1-sprint-first",
-      "source_name": "Premier of Victoria",
-      "search": {
-        "from": "BKK",
-        "to": "MEL",
-        "dep": "2027-03-31",
-        "ret": "2027-04-05"
       }
     },
     {

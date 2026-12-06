@@ -1,6 +1,6 @@
 {
   "country_code": "",
-  "generated_at": "2026-12-05T02:15:00Z",
+  "generated_at": "2026-12-06T02:12:32Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas around the world",
   "sub": "Upcoming festivals and events — dates checked on official sites. Tap one to see flights.",
@@ -40,6 +40,15 @@
       "source": "https://www.sydneynewyearseve.com/",
       "source_name": "City of Sydney",
       "route": "australia"
+    },
+    {
+      "title": "Jaipur Literature Festival",
+      "blurb": "Five days of author talks and book launches in Jaipur, India",
+      "dates": "14–18 Jan 2027",
+      "end": "2027-01-18",
+      "source": "https://www.jaipurliteraturefestival.org/",
+      "source_name": "Jaipur Literature Festival",
+      "route": "india"
     },
     {
       "title": "Celtic Connections in Glasgow",
@@ -85,15 +94,6 @@
       "source": "https://www.carnevale.venezia.it/en/",
       "source_name": "Carnevale di Venezia",
       "route": "italy"
-    },
-    {
-      "title": "Sapporo Snow Festival",
-      "blurb": "Huge snow and ice sculptures in Odori Park and other sites in Sapporo, Japan",
-      "dates": "4–11 Feb 2027",
-      "end": "2027-02-11",
-      "source": "https://www.sapporo.travel/en/event/event-list/sapporo_snow_festival/",
-      "source_name": "Sapporo Tourism",
-      "route": "japan"
     },
     {
       "title": "Lunar New Year",
