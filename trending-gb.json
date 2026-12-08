@@ -1,24 +1,10 @@
 {
   "country_code": "GB",
-  "generated_at": "2026-12-06T02:12:32Z",
+  "generated_at": "2026-12-08T02:12:03Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events reachable from the UK — dates checked on official sites. Tap one to see flights.",
   "items": [
-    {
-      "title": "Festival of Lights in Lyon",
-      "blurb": "Light installations projected onto buildings and streets across the city of Lyon, France",
-      "dates": "5–8 Dec 2026",
-      "end": "2026-12-08",
-      "source": "https://www.fetedeslumieres.lyon.fr/en",
-      "source_name": "Fête des Lumières (City of Lyon)",
-      "search": {
-        "from": "LHR",
-        "to": "LYS",
-        "dep": "2026-12-06",
-        "ret": "2026-12-09"
-      }
-    },
     {
       "title": "Christmas market in Nuremberg",
       "blurb": "One of Germany's best-known Christmas markets, on the old town's main square",
@@ -27,15 +13,6 @@
       "source": "https://tourismus.nuernberg.de/en/experience/christkindlesmarkt/",
       "source_name": "Nuremberg Tourism",
       "route": "germany"
-    },
-    {
-      "title": "Dubai Shopping Festival",
-      "blurb": "45 days of shopping promotions, concerts and events across Dubai",
-      "dates": "4 Dec 2026 – 17 Jan 2027",
-      "end": "2027-01-17",
-      "source": "https://www.wam.ae/en/article/c36ot7t-dubai-shopping-festival-launch-32nd-edition-4th",
-      "source_name": "WAM (UAE news agency)",
-      "route": "london-to-dubai"
     },
     {
       "title": "Hogmanay in Edinburgh",
@@ -52,6 +29,29 @@
       }
     },
     {
+      "title": "Rose Parade in Pasadena",
+      "blurb": "New Year's Day parade of floral floats and marching bands, followed by the Rose Bowl Game, in Pasadena, California",
+      "dates": "1 Jan 2027",
+      "end": "2027-01-01",
+      "source": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/",
+      "source_name": "Visit Pasadena",
+      "search": {
+        "from": "LHR",
+        "to": "LAX",
+        "dep": "2026-12-30",
+        "ret": "2027-01-02"
+      }
+    },
+    {
+      "title": "Dubai Shopping Festival",
+      "blurb": "45 days of shopping promotions, concerts and events across Dubai",
+      "dates": "4 Dec 2026 – 17 Jan 2027",
+      "end": "2027-01-17",
+      "source": "https://www.wam.ae/en/article/c36ot7t-dubai-shopping-festival-launch-32nd-edition-4th",
+      "source_name": "WAM (UAE news agency)",
+      "route": "london-to-dubai"
+    },
+    {
       "title": "Jaipur Literature Festival",
       "blurb": "Five days of author talks and book launches in Jaipur, India",
       "dates": "14–18 Jan 2027",
@@ -63,6 +63,20 @@
         "to": "JAI",
         "dep": "2027-01-13",
         "ret": "2027-01-19"
+      }
+    },
+    {
+      "title": "Dubai Desert Classic",
+      "blurb": "Professional golf tournament at Emirates Golf Club in Dubai",
+      "dates": "21–24 Jan 2027",
+      "end": "2027-01-24",
+      "source": "https://www.dubaidesertclassic.com/",
+      "source_name": "Dubai Desert Classic",
+      "search": {
+        "from": "LHR",
+        "to": "DXB",
+        "dep": "2027-01-20",
+        "ret": "2027-01-25"
       }
     },
     {
@@ -80,17 +94,17 @@
       }
     },
     {
-      "title": "Dubai Desert Classic",
-      "blurb": "Professional golf tournament at Emirates Golf Club in Dubai",
-      "dates": "21–24 Jan 2027",
-      "end": "2027-01-24",
-      "source": "https://www.dubaidesertclassic.com/",
-      "source_name": "Dubai Desert Classic",
+      "title": "Australian Open tennis",
+      "blurb": "The first tennis Grand Slam of the year, at Melbourne Park",
+      "dates": "11–31 Jan 2027",
+      "end": "2027-01-31",
+      "source": "https://www.melbournepark.com.au/event/australian-open-2027/",
+      "source_name": "Melbourne Park",
       "search": {
         "from": "LHR",
-        "to": "DXB",
-        "dep": "2027-01-20",
-        "ret": "2027-01-25"
+        "to": "MEL",
+        "dep": "2027-01-21",
+        "ret": "2027-02-01"
       }
     },
     {
@@ -119,34 +133,6 @@
         "to": "CTS",
         "dep": "2027-02-03",
         "ret": "2027-02-12"
-      }
-    },
-    {
-      "title": "Australian Open tennis",
-      "blurb": "The first tennis Grand Slam of the year, at Melbourne Park",
-      "dates": "11–31 Jan 2027",
-      "end": "2027-01-31",
-      "source": "https://www.melbournepark.com.au/event/australian-open-2027/",
-      "source_name": "Melbourne Park",
-      "search": {
-        "from": "LHR",
-        "to": "MEL",
-        "dep": "2027-01-21",
-        "ret": "2027-02-01"
-      }
-    },
-    {
-      "title": "Sydney Gay and Lesbian Mardi Gras",
-      "blurb": "Festival of parties, arts and events in Sydney, Australia, with the parade on the closing weekend",
-      "dates": "12 Feb – 7 Mar 2027",
-      "end": "2027-03-07",
-      "source": "https://www.mardigras.org.au",
-      "source_name": "Sydney Mardi Gras",
-      "search": {
-        "from": "LHR",
-        "to": "SYD",
-        "dep": "2027-02-11",
-        "ret": "2027-03-08"
       }
     },
     {

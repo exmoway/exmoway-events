@@ -1,6 +1,6 @@
 {
   "country_code": "",
-  "generated_at": "2026-12-06T02:12:32Z",
+  "generated_at": "2026-12-08T02:12:03Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas around the world",
   "sub": "Upcoming festivals and events — dates checked on official sites. Tap one to see flights.",
@@ -24,15 +24,6 @@
       "route": "germany"
     },
     {
-      "title": "Dubai Shopping Festival",
-      "blurb": "45 days of shopping promotions, concerts and events across Dubai",
-      "dates": "4 Dec 2026 – 17 Jan 2027",
-      "end": "2027-01-17",
-      "source": "https://www.wam.ae/en/article/c36ot7t-dubai-shopping-festival-launch-32nd-edition-4th",
-      "source_name": "WAM (UAE news agency)",
-      "route": "uae"
-    },
-    {
       "title": "New Year's Eve in Sydney",
       "blurb": "Fireworks over Sydney Harbour at 9pm and midnight",
       "dates": "31 Dec 2026",
@@ -40,6 +31,24 @@
       "source": "https://www.sydneynewyearseve.com/",
       "source_name": "City of Sydney",
       "route": "australia"
+    },
+    {
+      "title": "Rose Parade in Pasadena",
+      "blurb": "New Year's Day parade of floral floats and marching bands, followed by the Rose Bowl Game, in Pasadena, California",
+      "dates": "1 Jan 2027",
+      "end": "2027-01-01",
+      "source": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/",
+      "source_name": "Visit Pasadena",
+      "route": "usa"
+    },
+    {
+      "title": "Dubai Shopping Festival",
+      "blurb": "45 days of shopping promotions, concerts and events across Dubai",
+      "dates": "4 Dec 2026 – 17 Jan 2027",
+      "end": "2027-01-17",
+      "source": "https://www.wam.ae/en/article/c36ot7t-dubai-shopping-festival-launch-32nd-edition-4th",
+      "source_name": "WAM (UAE news agency)",
+      "route": "uae"
     },
     {
       "title": "Jaipur Literature Festival",
@@ -51,13 +60,13 @@
       "route": "india"
     },
     {
-      "title": "Celtic Connections in Glasgow",
-      "blurb": "Folk, roots and world music festival at venues across Glasgow, Scotland",
-      "dates": "14–31 Jan 2027",
-      "end": "2027-01-31",
-      "source": "https://www.celticconnections.com/",
-      "source_name": "Celtic Connections",
-      "route": "united-kingdom"
+      "title": "Dubai Desert Classic",
+      "blurb": "Professional golf tournament at Emirates Golf Club in Dubai",
+      "dates": "21–24 Jan 2027",
+      "end": "2027-01-24",
+      "source": "https://www.dubaidesertclassic.com/",
+      "source_name": "Dubai Desert Classic",
+      "route": "uae"
     },
     {
       "title": "Up Helly Aa fire festival in Lerwick",
@@ -69,6 +78,15 @@
       "route": "united-kingdom"
     },
     {
+      "title": "Celtic Connections in Glasgow",
+      "blurb": "Folk, roots and world music festival at venues across Glasgow, Scotland",
+      "dates": "14–31 Jan 2027",
+      "end": "2027-01-31",
+      "source": "https://www.celticconnections.com/",
+      "source_name": "Celtic Connections",
+      "route": "united-kingdom"
+    },
+    {
       "title": "Australian Open tennis",
       "blurb": "The first tennis Grand Slam of the year, at Melbourne Park",
       "dates": "11–31 Jan 2027",
@@ -76,24 +94,6 @@
       "source": "https://www.melbournepark.com.au/event/australian-open-2027/",
       "source_name": "Melbourne Park",
       "route": "australia"
-    },
-    {
-      "title": "Dubai Desert Classic",
-      "blurb": "Professional golf tournament at Emirates Golf Club in Dubai",
-      "dates": "21–24 Jan 2027",
-      "end": "2027-01-24",
-      "source": "https://www.dubaidesertclassic.com/",
-      "source_name": "Dubai Desert Classic",
-      "route": "uae"
-    },
-    {
-      "title": "Carnival of Venice",
-      "blurb": "Masks, costumes and events across Venice in the weeks before Lent",
-      "dates": "23 Jan – 9 Feb 2027",
-      "end": "2027-02-09",
-      "source": "https://www.carnevale.venezia.it/en/",
-      "source_name": "Carnevale di Venezia",
-      "route": "italy"
     },
     {
       "title": "Lunar New Year",
