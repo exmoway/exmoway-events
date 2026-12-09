@@ -1,6 +1,6 @@
 {
   "country_code": "AU",
-  "generated_at": "2026-12-08T02:12:03Z",
+  "generated_at": "2026-12-09T02:12:05Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from Australia — dates checked on official sites. Tap one to see flights from Sydney.",
@@ -26,6 +26,20 @@
         "to": "MEL",
         "dep": "2026-12-25",
         "ret": "2026-12-31"
+      }
+    },
+    {
+      "title": "Edinburgh's Hogmanay",
+      "blurb": "New Year celebrations in Edinburgh, Scotland, with a torchlight procession and street party",
+      "dates": "29–31 Dec 2026",
+      "end": "2026-12-31",
+      "source": "https://edwinterfest.com/hogmanay",
+      "source_name": "Edinburgh's Winter Festivals",
+      "search": {
+        "from": "SYD",
+        "to": "EDI",
+        "dep": "2026-12-28",
+        "ret": "2027-01-02"
       }
     },
     {
