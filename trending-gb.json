@@ -150,20 +150,6 @@
       }
     },
     {
-      "title": "Nice Carnival",
-      "blurb": "Parades, flower battles and floats along the Promenade des Anglais on the French Riviera",
-      "dates": "9–28 Feb 2027",
-      "end": "2027-02-28",
-      "source": "https://www.nicecarnaval.com/en/",
-      "source_name": "Nice Carnival",
-      "search": {
-        "from": "LHR",
-        "to": "NCE",
-        "dep": "2027-02-08",
-        "ret": "2027-03-01"
-      }
-    },
-    {
       "title": "Winter sun in Tenerife",
       "blurb": "Reliable winter warmth in the Canary Islands",
       "route": "london-to-tenerife-south"
