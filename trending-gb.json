@@ -1,6 +1,6 @@
 {
   "country_code": "GB",
-  "generated_at": "2026-12-09T02:12:05Z",
+  "generated_at": "2026-12-10T02:12:12Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events reachable from the UK — dates checked on official sites. Tap one to see flights.",
@@ -147,6 +147,20 @@
         "to": "CTS",
         "dep": "2027-02-03",
         "ret": "2027-02-12"
+      }
+    },
+    {
+      "title": "Nice Carnival",
+      "blurb": "Parades, flower battles and floats along the Promenade des Anglais on the French Riviera",
+      "dates": "9–28 Feb 2027",
+      "end": "2027-02-28",
+      "source": "https://www.nicecarnaval.com/en/",
+      "source_name": "Nice Carnival",
+      "search": {
+        "from": "LHR",
+        "to": "NCE",
+        "dep": "2027-02-08",
+        "ret": "2027-03-01"
       }
     },
     {
