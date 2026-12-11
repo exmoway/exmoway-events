@@ -1,6 +1,6 @@
 {
   "country_code": "AU",
-  "generated_at": "2026-12-10T02:12:12Z",
+  "generated_at": "2026-12-11T02:12:27Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from Australia — dates checked on official sites. Tap one to see flights from Sydney.",
@@ -66,15 +66,6 @@
       }
     },
     {
-      "title": "Australian Open tennis",
-      "blurb": "The first tennis Grand Slam of the year, at Melbourne Park",
-      "dates": "11–31 Jan 2027",
-      "end": "2027-01-31",
-      "source": "https://www.melbournepark.com.au/event/australian-open-2027/",
-      "source_name": "Melbourne Park",
-      "route": "sydney-to-melbourne"
-    },
-    {
       "title": "Dubai Desert Classic",
       "blurb": "Professional golf tournament at Emirates Golf Club in Dubai",
       "dates": "21–24 Jan 2027",
@@ -87,6 +78,15 @@
         "dep": "2027-01-20",
         "ret": "2027-01-25"
       }
+    },
+    {
+      "title": "Australian Open tennis",
+      "blurb": "The first tennis Grand Slam of the year, at Melbourne Park",
+      "dates": "11–31 Jan 2027",
+      "end": "2027-01-31",
+      "source": "https://www.melbournepark.com.au/event/australian-open-2027/",
+      "source_name": "Melbourne Park",
+      "route": "sydney-to-melbourne"
     },
     {
       "title": "Lunar New Year",
@@ -110,6 +110,20 @@
       "source": "https://www.carnevale.venezia.it/en/",
       "source_name": "Carnevale di Venezia",
       "route": "italy"
+    },
+    {
+      "title": "Rio Carnival parades",
+      "blurb": "Samba school parades at the Sambadrome in Rio de Janeiro, Brazil",
+      "dates": "7–9 Feb 2027",
+      "end": "2027-02-09",
+      "source": "https://liesa.org.br",
+      "source_name": "LIESA (Rio samba school league)",
+      "search": {
+        "from": "SYD",
+        "to": "GIG",
+        "dep": "2027-02-05",
+        "ret": "2027-02-10"
+      }
     },
     {
       "title": "Sapporo Snow Festival",
@@ -137,20 +151,6 @@
         "to": "YQB",
         "dep": "2027-02-04",
         "ret": "2027-02-15"
-      }
-    },
-    {
-      "title": "Super Bowl LXI, Los Angeles",
-      "blurb": "The NFL championship game at SoFi Stadium in Inglewood",
-      "dates": "14 Feb 2027",
-      "end": "2027-02-14",
-      "source": "https://www.santamonica.com/event/super-bowl-lxi-at-sofi-stadium",
-      "source_name": "Santa Monica Travel & Tourism",
-      "search": {
-        "from": "SYD",
-        "to": "LAX",
-        "dep": "2027-02-11",
-        "ret": "2027-02-17"
       }
     }
   ]
