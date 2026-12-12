@@ -1,6 +1,6 @@
 {
   "country_code": "",
-  "generated_at": "2026-12-11T02:12:27Z",
+  "generated_at": "2026-12-12T02:20:00Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas around the world",
   "sub": "Upcoming festivals and events — dates checked on official sites. Tap one to see flights.",
@@ -13,6 +13,15 @@
       "source": "https://tourismus.nuernberg.de/en/experience/christkindlesmarkt/",
       "source_name": "Nuremberg Tourism",
       "route": "germany"
+    },
+    {
+      "title": "Rolex Sydney Hobart Yacht Race",
+      "blurb": "Annual ocean yacht race from Sydney Harbour to Hobart, Tasmania, starting on Boxing Day",
+      "dates": "26 Dec 2026",
+      "end": "2026-12-26",
+      "source": "https://rolexsydneyhobart.com/",
+      "source_name": "Rolex Sydney Hobart Yacht Race",
+      "route": "australia"
     },
     {
       "title": "New Year's Eve in Sydney",
@@ -94,15 +103,6 @@
       "source": "https://www.melbournepark.com.au/event/australian-open-2027/",
       "source_name": "Melbourne Park",
       "route": "australia"
-    },
-    {
-      "title": "Lunar New Year",
-      "blurb": "The Year of the Goat begins — big celebrations in Singapore, Hong Kong, Taipei and beyond",
-      "dates": "6 Feb 2027",
-      "end": "2027-02-07",
-      "source": "https://www.mom.gov.sg/employment-practices/public-holidays",
-      "source_name": "Singapore Ministry of Manpower",
-      "route": "singapore"
     },
     {
       "title": "Thailand's cool season",

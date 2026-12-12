@@ -1,6 +1,6 @@
 {
   "country_code": "AE",
-  "generated_at": "2026-12-11T02:12:27Z",
+  "generated_at": "2026-12-12T02:20:00Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from the UAE — dates checked on official sites. Tap one to see flights from Dubai.",
@@ -13,6 +13,20 @@
       "source": "https://tourismus.nuernberg.de/en/experience/christkindlesmarkt/",
       "source_name": "Nuremberg Tourism",
       "route": "germany"
+    },
+    {
+      "title": "Rolex Sydney Hobart Yacht Race",
+      "blurb": "Annual ocean yacht race from Sydney Harbour to Hobart, Tasmania, starting on Boxing Day",
+      "dates": "26 Dec 2026",
+      "end": "2026-12-26",
+      "source": "https://rolexsydneyhobart.com/",
+      "source_name": "Rolex Sydney Hobart Yacht Race",
+      "search": {
+        "from": "DXB",
+        "to": "SYD",
+        "dep": "2026-12-24",
+        "ret": "2026-12-27"
+      }
     },
     {
       "title": "Hogmanay in Edinburgh",
@@ -147,20 +161,6 @@
         "to": "SIN",
         "dep": "2027-02-17",
         "ret": "2027-02-21"
-      }
-    },
-    {
-      "title": "Nice Carnival",
-      "blurb": "Parades, flower battles and floats along the Promenade des Anglais on the French Riviera",
-      "dates": "9–28 Feb 2027",
-      "end": "2027-02-28",
-      "source": "https://www.nicecarnaval.com/en/",
-      "source_name": "Nice Carnival",
-      "search": {
-        "from": "DXB",
-        "to": "NCE",
-        "dep": "2027-02-08",
-        "ret": "2027-03-01"
       }
     }
   ]
