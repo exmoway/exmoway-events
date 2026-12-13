@@ -1,6 +1,6 @@
 {
   "country_code": "GB",
-  "generated_at": "2026-12-12T02:20:00Z",
+  "generated_at": "2026-12-13T02:12:28Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events reachable from the UK — dates checked on official sites. Tap one to see flights.",
@@ -136,16 +136,16 @@
       }
     },
     {
-      "title": "Carnival of Venice",
-      "blurb": "Masks, costumes and events across Venice in the weeks before Lent",
-      "dates": "23 Jan – 9 Feb 2027",
-      "end": "2027-02-09",
-      "source": "https://www.carnevale.venezia.it/en/",
-      "source_name": "Carnevale di Venezia",
+      "title": "Sundance Film Festival",
+      "blurb": "Independent film festival with screenings and events, in its first edition in Boulder, Colorado",
+      "dates": "21–31 Jan 2027",
+      "end": "2027-01-31",
+      "source": "https://www.sundance.org/blogs/2027-sundance-film-festival-to-take-place-january-21-31-in-boulder-colorado/",
+      "source_name": "Sundance Institute",
       "search": {
         "from": "LHR",
-        "to": "VCE",
-        "dep": "2027-01-29",
+        "to": "DEN",
+        "dep": "2027-01-20",
         "ret": "2027-02-01"
       }
     },
