@@ -1,6 +1,6 @@
 {
   "country_code": "",
-  "generated_at": "2026-12-17T02:07:18Z",
+  "generated_at": "2026-12-18T02:07:12Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas around the world",
   "sub": "Upcoming festivals and events — dates checked on official sites. Tap one to see flights.",
@@ -87,15 +87,6 @@
       "route": "united-kingdom"
     },
     {
-      "title": "Celtic Connections in Glasgow",
-      "blurb": "Folk, roots and world music festival at venues across Glasgow, Scotland",
-      "dates": "14–31 Jan 2027",
-      "end": "2027-01-31",
-      "source": "https://www.celticconnections.com/",
-      "source_name": "Celtic Connections",
-      "route": "united-kingdom"
-    },
-    {
       "title": "Australian Open tennis",
       "blurb": "The first tennis Grand Slam of the year, at Melbourne Park",
       "dates": "11–31 Jan 2027",
@@ -105,9 +96,22 @@
       "route": "australia"
     },
     {
-      "title": "Thailand's cool season",
-      "blurb": "Bangkok and Chiang Mai are in their cool, dry season over the winter months",
-      "route": "thailand"
+      "title": "Carnival of Venice",
+      "blurb": "Masks, costumes and events across Venice in the weeks before Lent",
+      "dates": "23 Jan – 9 Feb 2027",
+      "end": "2027-02-09",
+      "source": "https://www.carnevale.venezia.it/en/",
+      "source_name": "Carnevale di Venezia",
+      "route": "italy"
+    },
+    {
+      "title": "Sapporo Snow Festival",
+      "blurb": "Huge snow and ice sculptures in Odori Park and other sites in Sapporo, Japan",
+      "dates": "4–11 Feb 2027",
+      "end": "2027-02-11",
+      "source": "https://www.sapporo.travel/en/event/event-list/sapporo_snow_festival/",
+      "source_name": "Sapporo Tourism",
+      "route": "japan"
     }
   ]
 }
