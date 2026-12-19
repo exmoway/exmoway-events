@@ -1,19 +1,10 @@
 {
   "country_code": "AU",
-  "generated_at": "2026-12-18T02:07:12Z",
+  "generated_at": "2026-12-19T02:07:09Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from Australia — dates checked on official sites. Tap one to see flights from Sydney.",
   "items": [
-    {
-      "title": "Christmas market in Nuremberg",
-      "blurb": "One of Germany's best-known Christmas markets, on the old town's main square",
-      "dates": "27 Nov – 24 Dec 2026",
-      "end": "2026-12-24",
-      "source": "https://tourismus.nuernberg.de/en/experience/christkindlesmarkt/",
-      "source_name": "Nuremberg Tourism",
-      "route": "germany"
-    },
     {
       "title": "Rolex Sydney Hobart Yacht Race",
       "blurb": "Annual ocean yacht race from Sydney Harbour to Hobart, Tasmania, starting on Boxing Day",
@@ -151,6 +142,20 @@
         "to": "CTS",
         "dep": "2027-02-03",
         "ret": "2027-02-12"
+      }
+    },
+    {
+      "title": "Nice Carnival",
+      "blurb": "Parades of floats, flower battles and street shows on the French Riviera in Nice, France",
+      "dates": "9–28 Feb 2027",
+      "end": "2027-02-28",
+      "source": "https://www.nicecarnaval.com/en/",
+      "source_name": "Nice Carnival",
+      "search": {
+        "from": "SYD",
+        "to": "NCE",
+        "dep": "2027-02-08",
+        "ret": "2027-03-01"
       }
     }
   ]
