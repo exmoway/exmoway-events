@@ -1,6 +1,6 @@
 {
   "country_code": "US",
-  "generated_at": "2026-12-19T02:07:09Z",
+  "generated_at": "2026-12-20T02:07:01Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from the US — dates checked on official sites. Tap one to see flights from New York.",
@@ -141,6 +141,20 @@
       }
     },
     {
+      "title": "Mardi Gras in New Orleans",
+      "blurb": "Carnival season in New Orleans, Louisiana, with parades and street celebrations leading up to Fat Tuesday",
+      "dates": "9 Feb 2027 (Fat Tuesday)",
+      "end": "2027-02-09",
+      "source": "https://www.mardigrasneworleans.com/",
+      "source_name": "Mardi Gras New Orleans",
+      "search": {
+        "from": "JFK",
+        "to": "MSY",
+        "dep": "2027-02-07",
+        "ret": "2027-02-10"
+      }
+    },
+    {
       "title": "Sapporo Snow Festival",
       "blurb": "Huge snow and ice sculptures in Odori Park and other sites in Sapporo, Japan",
       "dates": "4–11 Feb 2027",
@@ -152,20 +166,6 @@
         "to": "CTS",
         "dep": "2027-02-03",
         "ret": "2027-02-12"
-      }
-    },
-    {
-      "title": "Nice Carnival",
-      "blurb": "Parades of floats, flower battles and street shows on the French Riviera in Nice, France",
-      "dates": "9–28 Feb 2027",
-      "end": "2027-02-28",
-      "source": "https://www.nicecarnaval.com/en/",
-      "source_name": "Nice Carnival",
-      "search": {
-        "from": "JFK",
-        "to": "NCE",
-        "dep": "2027-02-08",
-        "ret": "2027-03-01"
       }
     }
   ]
