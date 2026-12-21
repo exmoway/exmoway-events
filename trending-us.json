@@ -1,6 +1,6 @@
 {
   "country_code": "US",
-  "generated_at": "2026-12-20T02:07:01Z",
+  "generated_at": "2026-12-21T02:08:18Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from the US — dates checked on official sites. Tap one to see flights from New York.",
@@ -155,17 +155,17 @@
       }
     },
     {
-      "title": "Sapporo Snow Festival",
-      "blurb": "Huge snow and ice sculptures in Odori Park and other sites in Sapporo, Japan",
-      "dates": "4–11 Feb 2027",
-      "end": "2027-02-11",
-      "source": "https://www.sapporo.travel/en/event/event-list/sapporo_snow_festival/",
-      "source_name": "Sapporo Tourism",
+      "title": "Cologne Carnival",
+      "blurb": "Street carnival in Cologne, Germany, from Weiberfastnacht to Veilchendienstag, with the Rosenmontag parade on 8 Feb",
+      "dates": "4–9 Feb 2027",
+      "end": "2027-02-09",
+      "source": "https://www.koeln.de/karneval/",
+      "source_name": "Cologne city guide (koeln.de)",
       "search": {
         "from": "JFK",
-        "to": "CTS",
+        "to": "CGN",
         "dep": "2027-02-03",
-        "ret": "2027-02-12"
+        "ret": "2027-02-10"
       }
     }
   ]
