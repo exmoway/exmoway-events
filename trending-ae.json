@@ -1,6 +1,6 @@
 {
   "country_code": "AE",
-  "generated_at": "2026-12-23T02:07:11Z",
+  "generated_at": "2026-12-24T02:07:11Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from the UAE — dates checked on official sites. Tap one to see flights from Dubai.",
@@ -30,20 +30,6 @@
         "from": "DXB",
         "to": "EDI",
         "dep": "2026-12-29",
-        "ret": "2027-01-02"
-      }
-    },
-    {
-      "title": "Edinburgh's Hogmanay",
-      "blurb": "New Year celebrations in Edinburgh, Scotland, with a torchlight procession and street party",
-      "dates": "29–31 Dec 2026",
-      "end": "2026-12-31",
-      "source": "https://edwinterfest.com/hogmanay",
-      "source_name": "Edinburgh's Winter Festivals",
-      "search": {
-        "from": "DXB",
-        "to": "EDI",
-        "dep": "2026-12-28",
         "ret": "2027-01-02"
       }
     },
@@ -151,6 +137,20 @@
         "from": "DXB",
         "to": "YQB",
         "dep": "2027-02-04",
+        "ret": "2027-02-15"
+      }
+    },
+    {
+      "title": "Super Bowl LXI in Los Angeles",
+      "blurb": "The NFL championship game at SoFi Stadium in Inglewood, near Los Angeles",
+      "dates": "14 Feb 2027",
+      "end": "2027-02-14",
+      "source": "https://www.nfl.com/news/super-bowl-lxi-event-info-overview",
+      "source_name": "NFL",
+      "search": {
+        "from": "DXB",
+        "to": "LAX",
+        "dep": "2027-02-13",
         "ret": "2027-02-15"
       }
     },
