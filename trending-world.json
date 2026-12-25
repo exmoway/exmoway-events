@@ -1,19 +1,10 @@
 {
   "country_code": "",
-  "generated_at": "2026-12-24T02:07:11Z",
+  "generated_at": "2026-12-25T02:07:14Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas around the world",
   "sub": "Upcoming festivals and events — dates checked on official sites. Tap one to see flights.",
   "items": [
-    {
-      "title": "Rolex Sydney Hobart Yacht Race",
-      "blurb": "Annual ocean yacht race from Sydney Harbour to Hobart, Tasmania, starting on Boxing Day",
-      "dates": "26 Dec 2026",
-      "end": "2026-12-26",
-      "source": "https://rolexsydneyhobart.com/",
-      "source_name": "Rolex Sydney Hobart Yacht Race",
-      "route": "australia"
-    },
     {
       "title": "New Year's Eve in Sydney",
       "blurb": "Fireworks over Sydney Harbour at 9pm and midnight",
@@ -112,6 +103,15 @@
       "source": "https://www.koeln.de/karneval/",
       "source_name": "Cologne city guide (koeln.de)",
       "route": "germany"
+    },
+    {
+      "title": "Nice Carnival",
+      "blurb": "Parades of floats and flower battles on the French Riviera in Nice, France",
+      "dates": "9–28 Feb 2027",
+      "end": "2027-02-28",
+      "source": "https://www.nicecarnaval.com/en/",
+      "source_name": "Carnaval de Nice",
+      "route": "france"
     }
   ]
 }
