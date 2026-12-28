@@ -1,6 +1,6 @@
 {
   "country_code": "SG",
-  "generated_at": "2026-12-27T02:06:59Z",
+  "generated_at": "2026-12-28T02:07:15Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from Singapore — dates checked on official sites. Tap one to see flights.",
@@ -68,6 +68,20 @@
         "to": "DXB",
         "dep": "2027-01-20",
         "ret": "2027-01-25"
+      }
+    },
+    {
+      "title": "Sydney Festival",
+      "blurb": "Three weeks of theatre, music, dance and free outdoor events across Sydney, Australia",
+      "dates": "7–25 Jan 2027",
+      "end": "2027-01-25",
+      "source": "https://www.sydney.com/node/221345",
+      "source_name": "Destination NSW (sydney.com)",
+      "search": {
+        "from": "SIN",
+        "to": "SYD",
+        "dep": "2027-01-06",
+        "ret": "2027-01-26"
       }
     },
     {
@@ -142,20 +156,6 @@
         "to": "CTS",
         "dep": "2027-02-03",
         "ret": "2027-02-09"
-      }
-    },
-    {
-      "title": "Sydney Gay and Lesbian Mardi Gras",
-      "blurb": "Three-week LGBTQIA+ arts and culture festival in Sydney, Australia, ending with the parade weekend",
-      "dates": "12 Feb – 7 Mar 2027",
-      "end": "2027-03-07",
-      "source": "https://www.mardigras.org.au/2027-festival/",
-      "source_name": "Sydney Mardi Gras",
-      "search": {
-        "from": "SIN",
-        "to": "SYD",
-        "dep": "2027-02-11",
-        "ret": "2027-03-08"
       }
     }
   ]

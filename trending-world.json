@@ -1,6 +1,6 @@
 {
   "country_code": "",
-  "generated_at": "2026-12-27T02:06:59Z",
+  "generated_at": "2026-12-28T02:07:15Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas around the world",
   "sub": "Upcoming festivals and events — dates checked on official sites. Tap one to see flights.",
@@ -60,6 +60,15 @@
       "route": "uae"
     },
     {
+      "title": "Sydney Festival",
+      "blurb": "Three weeks of theatre, music, dance and free outdoor events across Sydney, Australia",
+      "dates": "7–25 Jan 2027",
+      "end": "2027-01-25",
+      "source": "https://www.sydney.com/node/221345",
+      "source_name": "Destination NSW (sydney.com)",
+      "route": "australia"
+    },
+    {
       "title": "Up Helly Aa fire festival in Lerwick",
       "blurb": "Torch-lit procession and Viking longship burning in Lerwick, Shetland, Scotland",
       "dates": "26 Jan 2027",
@@ -103,15 +112,6 @@
       "source": "https://www.koeln.de/karneval/",
       "source_name": "Cologne city guide (koeln.de)",
       "route": "germany"
-    },
-    {
-      "title": "Nice Carnival",
-      "blurb": "Parades of floats and flower battles on the French Riviera in Nice, France",
-      "dates": "9–28 Feb 2027",
-      "end": "2027-02-28",
-      "source": "https://www.nicecarnaval.com/en/",
-      "source_name": "Carnaval de Nice",
-      "route": "france"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "country_code": "US",
-  "generated_at": "2026-12-27T02:06:59Z",
+  "generated_at": "2026-12-28T02:07:15Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from the US — dates checked on official sites. Tap one to see flights from New York.",
@@ -73,6 +73,20 @@
         "to": "DXB",
         "dep": "2027-01-20",
         "ret": "2027-01-25"
+      }
+    },
+    {
+      "title": "Sydney Festival",
+      "blurb": "Three weeks of theatre, music, dance and free outdoor events across Sydney, Australia",
+      "dates": "7–25 Jan 2027",
+      "end": "2027-01-25",
+      "source": "https://www.sydney.com/node/221345",
+      "source_name": "Destination NSW (sydney.com)",
+      "search": {
+        "from": "JFK",
+        "to": "SYD",
+        "dep": "2027-01-06",
+        "ret": "2027-01-26"
       }
     },
     {
@@ -152,20 +166,6 @@
         "to": "CGN",
         "dep": "2027-02-03",
         "ret": "2027-02-10"
-      }
-    },
-    {
-      "title": "Nice Carnival",
-      "blurb": "Parades of floats and flower battles on the French Riviera in Nice, France",
-      "dates": "9–28 Feb 2027",
-      "end": "2027-02-28",
-      "source": "https://www.nicecarnaval.com/en/",
-      "source_name": "Carnaval de Nice",
-      "search": {
-        "from": "JFK",
-        "to": "NCE",
-        "dep": "2027-02-08",
-        "ret": "2027-03-01"
       }
     }
   ]
