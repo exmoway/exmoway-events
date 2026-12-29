@@ -1,6 +1,6 @@
 {
   "country_code": "US",
-  "generated_at": "2026-12-28T02:07:15Z",
+  "generated_at": "2026-12-29T02:07:09Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from the US — dates checked on official sites. Tap one to see flights from New York.",
@@ -17,20 +17,6 @@
         "to": "EDI",
         "dep": "2026-12-29",
         "ret": "2027-01-02"
-      }
-    },
-    {
-      "title": "New Year's Eve in Sydney",
-      "blurb": "Fireworks over Sydney Harbour at 9pm and midnight",
-      "dates": "31 Dec 2026",
-      "end": "2026-12-31",
-      "source": "https://www.sydneynewyearseve.com/",
-      "source_name": "City of Sydney",
-      "search": {
-        "from": "JFK",
-        "to": "SYD",
-        "dep": "2026-12-27",
-        "ret": "2027-01-05"
       }
     },
     {
