@@ -1,38 +1,10 @@
 {
   "country_code": "AU",
-  "generated_at": "2026-12-31T02:07:15Z",
+  "generated_at": "2027-01-01T02:10:00Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events from Australia — dates checked on official sites. Tap one to see flights from Sydney.",
   "items": [
-    {
-      "title": "Boxing Day Test at the MCG",
-      "blurb": "Australia v New Zealand Test cricket at the Melbourne Cricket Ground",
-      "dates": "26–30 Dec 2026",
-      "end": "2026-12-30",
-      "source": "https://www.mcg.org.au/news/2026/march/international-cricket-schedule-confirmed-for-202627",
-      "source_name": "Melbourne Cricket Ground",
-      "search": {
-        "from": "SYD",
-        "to": "MEL",
-        "dep": "2026-12-30",
-        "ret": "2026-12-31"
-      }
-    },
-    {
-      "title": "Edinburgh's Hogmanay",
-      "blurb": "New Year celebrations in Edinburgh, Scotland, with a torchlight procession and street party",
-      "dates": "29–31 Dec 2026",
-      "end": "2026-12-31",
-      "source": "https://edwinterfest.com/hogmanay",
-      "source_name": "Edinburgh's Winter Festivals",
-      "search": {
-        "from": "SYD",
-        "to": "EDI",
-        "dep": "2026-12-30",
-        "ret": "2027-01-02"
-      }
-    },
     {
       "title": "Dubai Shopping Festival",
       "blurb": "45 days of shopping promotions, concerts and events across Dubai",

@@ -1,38 +1,10 @@
 {
   "country_code": "GB",
-  "generated_at": "2026-12-31T02:07:15Z",
+  "generated_at": "2027-01-01T02:10:00Z",
   "_note": "Exmoway events list. Every dated item lists the official/checkable page its dates were verified on. Never add prices, percentages or search-volume claims. Items disappear automatically after their \"end\" date.",
   "headline": "Events & ideas for your next trip",
   "sub": "Upcoming events reachable from the UK — dates checked on official sites. Tap one to see flights.",
   "items": [
-    {
-      "title": "Hogmanay in Edinburgh",
-      "blurb": "Scotland's famous New Year's Eve street party in the city centre",
-      "dates": "31 Dec 2026",
-      "end": "2026-12-31",
-      "source": "https://edwinterfest.com/about-hogmanay",
-      "source_name": "Edinburgh's Hogmanay",
-      "search": {
-        "from": "LHR",
-        "to": "EDI",
-        "dep": "2026-12-30",
-        "ret": "2027-01-01"
-      }
-    },
-    {
-      "title": "Rose Parade in Pasadena",
-      "blurb": "New Year's Day parade of floral floats and marching bands, followed by the Rose Bowl Game, in Pasadena, California",
-      "dates": "1 Jan 2027",
-      "end": "2027-01-01",
-      "source": "https://www.visitpasadena.com/events/annual-events/rose-parade-guide/",
-      "source_name": "Visit Pasadena",
-      "search": {
-        "from": "LHR",
-        "to": "LAX",
-        "dep": "2026-12-30",
-        "ret": "2027-01-02"
-      }
-    },
     {
       "title": "Dubai Shopping Festival",
       "blurb": "45 days of shopping promotions, concerts and events across Dubai",
@@ -127,6 +99,20 @@
       }
     },
     {
+      "title": "Lunar New Year",
+      "blurb": "The Year of the Goat begins — big celebrations in Singapore, Hong Kong, Taipei and beyond",
+      "dates": "6 Feb 2027",
+      "end": "2027-02-07",
+      "source": "https://www.mom.gov.sg/employment-practices/public-holidays",
+      "source_name": "Singapore Ministry of Manpower",
+      "search": {
+        "from": "LHR",
+        "to": "SIN",
+        "dep": "2027-02-04",
+        "ret": "2027-02-08"
+      }
+    },
+    {
       "title": "Carnival of Venice",
       "blurb": "Masks, costumes and events across Venice in the weeks before Lent",
       "dates": "23 Jan – 9 Feb 2027",
@@ -152,6 +138,20 @@
         "to": "CGN",
         "dep": "2027-02-03",
         "ret": "2027-02-10"
+      }
+    },
+    {
+      "title": "Sapporo Snow Festival",
+      "blurb": "Huge snow and ice sculptures in Odori Park and other sites in Sapporo, Japan",
+      "dates": "4–11 Feb 2027",
+      "end": "2027-02-11",
+      "source": "https://www.sapporo.travel/en/event/event-list/sapporo_snow_festival/",
+      "source_name": "Sapporo Tourism",
+      "search": {
+        "from": "LHR",
+        "to": "CTS",
+        "dep": "2027-02-03",
+        "ret": "2027-02-12"
       }
     },
     {
